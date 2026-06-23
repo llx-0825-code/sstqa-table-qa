@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+dist/
+build/
+*.egg-info/
+data/processed/*.json
+outputs/*.jsonl
+outputs/*.json
+node_modules/
+report/node_modules/
+report/_*.js
+report/_unzip/
+report/_verify/
+*.png
